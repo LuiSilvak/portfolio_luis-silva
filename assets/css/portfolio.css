@@ -458,15 +458,6 @@ input:focus-visible {
     font-size: 1.15rem;
 }
 
-.card-image.placeholder::after {
-    content: 'Projeto em construção';
-    position: absolute;
-    bottom: 14px;
-    left: 18px;
-    font-size: 0.82rem;
-    color: var(--text-muted);
-}
-
 .card-content {
     padding: 1.4rem 1.5rem 1.35rem;
     display: flex;
