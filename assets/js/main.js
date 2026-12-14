@@ -116,9 +116,17 @@ document.addEventListener('DOMContentLoaded', () => {
                     observer.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.6 });
+        }, { threshold: 0.15 });
 
-        counters.forEach(el => counterObserver.observe(el));
+        counters.forEach(el => {
+            // Se o elemento já estiver visível no carregamento, anima imediatamente
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+                animateCounter(el);
+            } else {
+                counterObserver.observe(el);
+            }
+        });
     } else {
         counters.forEach(el => { el.textContent = el.dataset.counter; });
     }

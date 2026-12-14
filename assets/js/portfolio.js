@@ -99,6 +99,22 @@ export function initPortfolio(projetos) {
 
             projectsGrid.appendChild(card);
         });
+
+        // Fallback: se a imagem não carregar (404), substitui pelo placeholder
+        projectsGrid.querySelectorAll('img.card-image').forEach(img => {
+            img.addEventListener('error', function () {
+                const card = this.closest('.project-card');
+                if (!card) return;
+                const index = [...projectsGrid.children].indexOf(card);
+                const projeto = lista[index];
+                const icon = projeto ? pickIcon(projeto.tecnologias) : 'fa-folder-open';
+                const placeholder = document.createElement('div');
+                placeholder.className = 'card-image placeholder';
+                placeholder.setAttribute('aria-hidden', 'true');
+                placeholder.innerHTML = `<div class="ph-icon"><i class="fas ${icon}"></i></div>`;
+                this.replaceWith(placeholder);
+            }, { once: true });
+        });
     }
 
     // MODAL
