@@ -35,10 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typedTarget) {
         const roles = [
             'Analista de Dados',
-            'Desenvolvedor Full Stack',
             'Engenheiro de Dados',
-            'Especialista em Automação',
-            'Engenheiro Mecânico'
+            'Desenvolvedor Python'
         ];
 
         if (prefersReducedMotion) {
