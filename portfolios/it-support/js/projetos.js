@@ -3,9 +3,9 @@ export const projetos = [
   {
     titulo: "Gerenciamento Remoto de Laboratório",
     descricao: "Scripts PowerShell para ligar (Wake-on-LAN), desligar, reiniciar e verificar o status das máquinas Windows de um laboratório, com execução de comandos remotos e registro de logs.",
-    imagem: "",
+    imagem: "https://opengraph.githubassets.com/1/LuiSilvak/Gerenciamento-Laboratorio",
     tipo: "imagem",
-    conteudo: "",
+    conteudo: "https://opengraph.githubassets.com/1/LuiSilvak/Gerenciamento-Laboratorio",
     linkLive: "",
     linkRepo: "https://github.com/LuiSilvak/Gerenciamento-Laboratorio",
     tecnologias: ["PowerShell", "Redes", "Suporte"]

@@ -1201,49 +1201,13 @@ html.js [data-reveal].is-visible {
 
 .contact-info-item a:hover { color: var(--accent); }
 
-/* Formulário */
-.contact-form {
-    max-width: 680px;
-    margin: 0 auto;
-    display: grid;
+/* Chamada para contato direto */
+.contact-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
 }
-
-.contact-form .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-}
-
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 0.95rem 1.2rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    font-family: var(--font-body);
-    font-size: 0.95rem;
-    transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
-}
-
-.contact-form input::placeholder,
-.contact-form textarea::placeholder { color: var(--text-faint); }
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: rgba(var(--accent-rgb), 0.6);
-    box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.15);
-}
-
-.contact-form textarea {
-    min-height: 160px;
-    resize: vertical;
-}
-
-.contact-form button { justify-self: center; min-width: 240px; }
 
 /* --------------------------------------------------------------------------
    14. RODAPÉ
@@ -1387,7 +1351,6 @@ main section[id] { scroll-margin-top: var(--header-h); }
     .timeline-item { margin-left: 32px; padding: 1.4rem 1.3rem; }
     .timeline-dot { left: -29px; }
 
-    .contact-form .form-row { grid-template-columns: 1fr; }
 
     .linkedin-certs { justify-content: center; text-align: center; }
     .linkedin-certs-left { flex-direction: column; }

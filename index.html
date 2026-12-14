@@ -36,7 +36,7 @@
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="assets/css/style.css?v=2">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- Dados estruturados -->
@@ -727,21 +727,14 @@
                 </div>
             </div>
 
-            <!-- TODO: Substitua SEU_CODIGO_AQUI pelo ID do seu formulário em formspree.io -->
-            <form class="contact-form" action="https://formspree.io/f/SEU_CODIGO_AQUI" method="POST" data-reveal>
-                <div class="form-row">
-                    <input type="text" name="name" placeholder="Seu nome completo" required aria-label="Seu nome completo">
-                    <input type="email" name="_replyto" placeholder="Seu email" required aria-label="Seu email">
-                </div>
-                <textarea name="message" placeholder="Sua mensagem" required aria-label="Sua mensagem"></textarea>
-                <button type="submit" class="btn btn-primary">
-                    Enviar Mensagem <i class="fas fa-paper-plane" aria-hidden="true"></i>
-                </button>
-                <p class="form-notice" style="font-size: 0.8rem; color: rgba(255,255,255,0.4); margin-top: 0.5rem; text-align: center;">
-                    Enquanto o formulário está sendo configurado, envie sua mensagem diretamente para
-                    <a href="mailto:luisilvaoliveira4@gmail.com" style="color: var(--accent-blue);">luisilvaoliveira4@gmail.com</a>.
-                </p>
-            </form>
+            <div class="contact-cta" data-reveal>
+                <a href="mailto:luisilvaoliveira4@gmail.com" class="btn btn-primary">
+                    <i class="fas fa-envelope" aria-hidden="true"></i> Enviar e-mail
+                </a>
+                <a href="https://www.linkedin.com/in/luissilvak" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i> Conversar no LinkedIn
+                </a>
+            </div>
         </div>
     </section>
 </main>
