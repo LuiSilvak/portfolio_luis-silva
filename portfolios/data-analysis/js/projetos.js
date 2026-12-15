@@ -3,6 +3,16 @@ const PBI = "https://app.powerbi.com/view?r=";
 
 export const projetos = [
   {
+    titulo: "Preço dos Combustíveis no Maranhão (2024–2026)",
+    descricao: "1,4 milhão de preços da ANP (dados abertos): a gasolina subiu 25% no estado, o diesel subiu R$ 1,52 em 6 semanas e devolveu só 18% depois, e o etanol não compensou em nenhum mês. Relatório completo e código reproduzível.",
+    imagem: "./images/combustiveis-maranhao.jpg",
+    tipo: "imagem",
+    conteudo: "./images/combustiveis-maranhao.jpg",
+    linkLive: "https://luisilvak.github.io/combustiveis-maranhao/",
+    linkRepo: "https://github.com/LuiSilvak/combustiveis-maranhao",
+    tecnologias: ["Python", "Pandas", "Matplotlib", "Dados Abertos"]
+  },
+  {
     titulo: "Dashboard de Vendas (Power BI)",
     descricao: "Painel com quantidade vendida, faturamento total e ticket médio, evolução das vendas por data e quebras por região, categoria e produto, com filtros de produto, vendedor e região. Dados simulados.",
     imagem: "./images/powerbi-vendas.jpg",
@@ -51,25 +61,5 @@ export const projetos = [
     linkLive: "",
     linkRepo: "",
     tecnologias: ["Power BI", "Qlik Sense", "ETL"]
-  },
-  {
-    titulo: "Análise de Dados de COVID-19",
-    descricao: "Análise da evolução da pandemia: casos confirmados, óbitos, recuperações e vacinação ao longo do tempo, com comparação entre regiões e gráficos de séries temporais.",
-    imagem: "./images/covid19.jpg",
-    tipo: "imagem",
-    conteudo: "./images/covid19.jpg",
-    linkLive: "",
-    linkRepo: "https://github.com/LuiSilvak/COVID-19_Data_Analysis",
-    tecnologias: ["Python", "Pandas", "Matplotlib"]
-  },
-  {
-    titulo: "Analisador de Tráfego Web",
-    descricao: "Métricas de comportamento de usuários em um site: visitas, páginas mais acessadas, tempo médio de sessão e origem do tráfego (orgânico, direto, redes sociais, anúncios).",
-    imagem: "./images/trafego-web.jpg",
-    tipo: "imagem",
-    conteudo: "./images/trafego-web.jpg",
-    linkLive: "",
-    linkRepo: "https://github.com/LuiSilvak/Web-Traffic_Analyzer",
-    tecnologias: ["Python", "Pandas", "Matplotlib"]
   }
 ];
