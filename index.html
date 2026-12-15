@@ -38,7 +38,7 @@
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="assets/css/style.css?v=5">
+    <link rel="stylesheet" href="assets/css/style.css?v=6">
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- Dados estruturados -->
@@ -82,6 +82,7 @@
                 <li><a href="#about">Sobre</a></li>
                 <li><a href="#skills">Habilidades</a></li>
                 <li><a href="#projects">Portfólios</a></li>
+                <li><a href="#ensino">Ensino</a></li>
                 <li><a href="#experience">Experiência</a></li>
                 <li><a href="#education">Formação</a></li>
                 <li class="nav-cta"><a href="#contact">Contato</a></li>
@@ -132,6 +133,12 @@
                         <i class="fas fa-file-arrow-down" aria-hidden="true"></i> Resume (EN)
                     </a>
                 </div>
+
+                <a href="#ensino" class="hero-teach" data-reveal style="--reveal-delay: 0.45s">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    <span><strong>Trilhas gratuitas:</strong> Dados do Zero e TI do Zero</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
 
                 <div class="hero-stats" data-reveal style="--reveal-delay: 0.5s">
                     <div class="hero-stat">
@@ -366,36 +373,77 @@
                     </div>
                 </a>
             </div>
+        </div>
+    </section>
 
-            <!-- Ensino: trilhas gratuitas publicadas em outros repositórios -->
-            <div id="ensino" class="linkedin-certs" data-reveal>
-                <div class="linkedin-certs-left">
-                    <span class="linkedin-badge"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
-                    <div>
-                        <h3>Ensino · Trilhas gratuitas</h3>
-                        <p>Trilhas para iniciantes, em português: <strong>Dados do Zero</strong>, de análise de dados, e <strong>TI do Zero</strong>, de suporte técnico, com aulas, exercícios e quizzes.</p>
-                    </div>
-                </div>
-                <div class="ensino-links">
-                    <a class="btn btn-secondary"
-                       href="https://luisilvak.github.io/dados-do-zero/"
-                       target="_blank"
-                       rel="noopener">
-                        Dados do Zero <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                    </a>
-                    <a class="btn btn-secondary"
-                       href="https://luisilvak.github.io/ti-do-zero/"
-                       target="_blank"
-                       rel="noopener">
-                        TI do Zero <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                    </a>
-                </div>
+
+    <!-- ============ ENSINO ============ -->
+    <section id="ensino" class="section teaching section-alt">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="section-eyebrow">Ensino</span>
+                <h2 class="section-title">Trilhas gratuitas</h2>
+                <p class="section-desc">Escrevi duas trilhas para quem está começando em tecnologia, em português e de graça: sem cadastro, com exercícios práticos e o progresso salvo no próprio navegador.</p>
+            </div>
+
+            <div class="teach-grid">
+                <a href="https://luisilvak.github.io/dados-do-zero/" target="_blank" rel="noopener" class="project-card-link" data-reveal>
+                    <article class="project-card teach-card teach-dados">
+                        <div class="project-card-top">
+                            <span class="project-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+                            <i class="fas fa-arrow-up-right-from-square project-arrow" aria-hidden="true"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Dados do Zero</h3>
+                            <p>Análise de dados do primeiro contato até um projeto completo para o portfólio, sempre com a mesma base de vendas.</p>
+                        </div>
+                        <ul class="teach-facts">
+                            <li><i class="fas fa-layer-group" aria-hidden="true"></i> 6 módulos · 26 aulas</li>
+                            <li><i class="fas fa-code" aria-hidden="true"></i> Editores de SQL e Python no navegador</li>
+                            <li><i class="fas fa-check-double" aria-hidden="true"></i> Correção automática dos exercícios</li>
+                        </ul>
+                        <div class="teach-tags">
+                            <span class="chip">Planilhas</span>
+                            <span class="chip">SQL</span>
+                            <span class="chip">Power BI</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">Estatística</span>
+                        </div>
+                        <span class="project-cta">Acessar a trilha <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </article>
+                </a>
+
+                <a href="https://luisilvak.github.io/ti-do-zero/" target="_blank" rel="noopener" class="project-card-link" data-reveal style="--reveal-delay: 0.08s">
+                    <article class="project-card teach-card teach-ti">
+                        <div class="project-card-top">
+                            <span class="project-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+                            <i class="fas fa-arrow-up-right-from-square project-arrow" aria-hidden="true"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>TI do Zero</h3>
+                            <p>Suporte técnico para quem quer o primeiro emprego em TI: do hardware ao atendimento, com casos reais de help desk.</p>
+                        </div>
+                        <ul class="teach-facts">
+                            <li><i class="fas fa-layer-group" aria-hidden="true"></i> 7 módulos · 28 aulas</li>
+                            <li><i class="fas fa-list-check" aria-hidden="true"></i> Quizzes com correção na hora</li>
+                            <li><i class="fas fa-trophy" aria-hidden="true"></i> Avaliação final com tela de conclusão</li>
+                        </ul>
+                        <div class="teach-tags">
+                            <span class="chip">Hardware</span>
+                            <span class="chip">Windows e Linux</span>
+                            <span class="chip">Redes</span>
+                            <span class="chip">Segurança</span>
+                            <span class="chip">Microsoft 365</span>
+                        </div>
+                        <span class="project-cta">Acessar a trilha <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </article>
+                </a>
             </div>
         </div>
     </section>
 
     <!-- ============ EXPERIÊNCIA ============ -->
-    <section id="experience" class="section experience section-alt">
+    <section id="experience" class="section experience">
         <div class="container">
             <div class="section-head" data-reveal>
                 <span class="section-eyebrow">Trajetória</span>
@@ -500,7 +548,7 @@
     </section>
 
     <!-- ============ FORMAÇÃO ============ -->
-    <section id="education" class="section education">
+    <section id="education" class="section education section-alt">
         <div class="container">
             <div class="section-head" data-reveal>
                 <span class="section-eyebrow">Estudos</span>
@@ -642,7 +690,7 @@
     </section>
 
     <!-- ============ CONTATO ============ -->
-    <section id="contact" class="section contact section-alt">
+    <section id="contact" class="section contact">
         <div class="container">
             <div class="section-head" data-reveal>
                 <span class="section-eyebrow">Vamos conversar</span>
