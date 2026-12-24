@@ -69,6 +69,6 @@ python -m http.server 8000
 
 ## Contato
 
-- **Email:** luisilvaoliveira4@gmail.com
+- **Email:** tec.eng.python@gmail.com
 - **LinkedIn:** https://linkedin.com/in/luissilvak
 - **GitHub:** https://github.com/LuiSilvak
