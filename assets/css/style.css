@@ -242,6 +242,9 @@ html.js [data-reveal].is-visible {
         backdrop-filter 0.35s var(--ease);
 }
 
+/* Sem isto o cabeçalho encolhe e o menu gruda no nome */
+.header .container { width: 100%; }
+
 .header--scrolled {
     background: rgba(5, 8, 15, 0.82);
     -webkit-backdrop-filter: blur(18px);
