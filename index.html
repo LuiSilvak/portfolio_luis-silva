@@ -39,7 +39,7 @@
     <!-- Ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="assets/css/style.css?v=8">
+    <link rel="stylesheet" href="assets/css/style.css?v=9">
     <script>document.documentElement.classList.add('js');</script>
 
     <!-- Dados estruturados -->
@@ -113,12 +113,13 @@
                 </h1>
 
                 <p class="hero-roles" data-reveal style="--reveal-delay: 0.2s">
-                    <span class="typed-text" id="typed-roles" aria-label="Analista de Dados, Engenheiro de Dados, Desenvolvedor Python"></span><span class="typed-cursor" aria-hidden="true">|</span>
+                    <span class="role-title">Analista de Dados</span>
+                    <span class="role-stack">Python, SQL e Power BI</span>
                 </p>
 
                 <p class="hero-tagline" data-reveal style="--reveal-delay: 0.3s">
-                    Transformo dados em decisões e ideias em soluções — com Python, APIs,
-                    Data Analytics e Automação.
+                    Crio painéis, automações e sistemas para o setor público.
+                    Hoje desenvolvo para a Escola de Contas do TCE-MA.
                 </p>
 
                 <div class="hero-buttons" data-reveal style="--reveal-delay: 0.4s">
@@ -159,9 +160,42 @@
             </div>
         </div>
 
-        <a href="#about" class="hero-scroll-cue" aria-label="Rolar para a próxima seção">
+        <a href="#destaque" class="hero-scroll-cue" aria-label="Rolar para a próxima seção">
             <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </a>
+    </section>
+
+    <!-- ============ PROJETO EM DESTAQUE ============ -->
+    <section id="destaque" class="section section-alt featured">
+        <div class="container featured-grid">
+            <div class="featured-text" data-reveal>
+                <span class="section-eyebrow">Projeto em destaque</span>
+                <h2 class="section-title">Quanto ficou mais caro abastecer no Maranhão?</h2>
+                <p class="featured-desc">Analisei <strong>1,4 milhão de preços</strong> coletados pela ANP em postos de todo o Brasil, de janeiro de 2024 a junho de 2026.</p>
+                <ul class="featured-facts">
+                    <li><strong>+25%</strong> <span>na gasolina do Maranhão, contra 18% no Brasil</span></li>
+                    <li><strong>18%</strong> <span>da alta do diesel foi devolvida nas 11 semanas seguintes ao pico</span></li>
+                    <li><strong>R$ 28,83</strong> <span>de diferença em um tanque de 50 litros entre postos de São Luís</span></li>
+                </ul>
+                <div class="about-chips">
+                    <span class="chip">Python</span>
+                    <span class="chip">Pandas</span>
+                    <span class="chip">Matplotlib</span>
+                    <span class="chip">Dados abertos</span>
+                </div>
+                <div class="featured-buttons">
+                    <a href="https://luisilvak.github.io/combustiveis-maranhao/" target="_blank" rel="noopener" class="btn btn-primary">
+                        Ver análise <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/LuiSilvak/combustiveis-maranhao" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <i class="fab fa-github" aria-hidden="true"></i> Ver código
+                    </a>
+                </div>
+            </div>
+            <a href="https://luisilvak.github.io/combustiveis-maranhao/" target="_blank" rel="noopener" class="featured-image" data-reveal>
+                <img src="portfolios/data-analysis/images/combustiveis-maranhao.jpg" alt="Gráfico do preço mediano por litro no Maranhão, de janeiro de 2024 a junho de 2026: diesel S10 a R$ 7,15, gasolina a R$ 6,88 e etanol a R$ 5,20 no último mês" width="1200" height="640" loading="lazy">
+            </a>
+        </div>
     </section>
 
     <!-- ============ SOBRE ============ -->
@@ -754,7 +788,7 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
 </button>
 
-<script defer src="assets/js/main.js?v=4"></script>
+<script defer src="assets/js/main.js?v=5"></script>
 
 </body>
 </html>

@@ -10,7 +10,6 @@ Automação de Processos, Suporte de TI e Engenharia Mecânica.
 - Design premium dark com glassmorphism, gradientes e animações suaves
 - **Zero frameworks e zero build** — HTML, CSS e JavaScript puros
 - Animações de reveal com `IntersectionObserver` (sem bibliotecas externas)
-- Efeito de digitação no hero implementado em JS puro
 - 6 galerias de portfólio por área, com filtros, busca e modal de detalhes
 - Somente projetos reais: repositórios no GitHub, dashboards Power BI interativos e experiência profissional
 - Acessível: skip link, `aria-*`, navegação por teclado e `prefers-reduced-motion`

@@ -28,59 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ============================
-    // 2. EFEITO DE DIGITAÇÃO (substitui o typed.js)
-    // ============================
-    const typedTarget = document.getElementById('typed-roles');
-
-    if (typedTarget) {
-        const roles = [
-            'Analista de Dados',
-            'Engenheiro de Dados',
-            'Desenvolvedor Python'
-        ];
-
-        if (prefersReducedMotion) {
-            typedTarget.textContent = roles[0];
-        } else {
-            let roleIndex = 0;
-            let charIndex = 0;
-            let deleting = false;
-
-            const TYPE_DELAY = 65;
-            const DELETE_DELAY = 32;
-            const HOLD_DELAY = 2100;
-
-            const tick = () => {
-                const current = roles[roleIndex];
-
-                if (!deleting) {
-                    charIndex++;
-                    typedTarget.textContent = current.slice(0, charIndex);
-
-                    if (charIndex === current.length) {
-                        deleting = true;
-                        setTimeout(tick, HOLD_DELAY);
-                        return;
-                    }
-                    setTimeout(tick, TYPE_DELAY);
-                } else {
-                    charIndex--;
-                    typedTarget.textContent = current.slice(0, charIndex);
-
-                    if (charIndex === 0) {
-                        deleting = false;
-                        roleIndex = (roleIndex + 1) % roles.length;
-                    }
-                    setTimeout(tick, DELETE_DELAY);
-                }
-            };
-
-            setTimeout(tick, 500);
-        }
-    }
-
-    // ============================
-    // 3. CONTADORES ANIMADOS (STATS DO HERO)
+    // 2. CONTADORES ANIMADOS (STATS DO HERO)
     // ============================
     const counters = document.querySelectorAll('[data-counter]');
 
@@ -130,11 +78,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ============================
-    // 4. ELEMENTOS PRINCIPAIS
+    // 3. ELEMENTOS PRINCIPAIS
     // ============================
     const header = document.querySelector('.header');
     const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
-    const sections = Array.from(document.querySelectorAll('main section[id]'));
+    const sections = Array.from(document.querySelectorAll('main section[id]'))
+        .filter(section => document.querySelector(`.nav-links a[href="#${section.id}"]`));
     const menuToggle = document.querySelector('.menu-toggle');
     const navLinksList = document.querySelector('.nav-links');
     const logoLink = document.querySelector('.logo');
@@ -142,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const backToTop = document.querySelector('.back-to-top');
 
     // ============================
-    // 5. LINK ATIVO DE ACORDO COM O SCROLL
+    // 4. LINK ATIVO DE ACORDO COM O SCROLL
     // ============================
     const setActiveLink = (id) => {
         navLinks.forEach(link => {
@@ -166,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     // ============================
-    // 6. MENU (CLIQUE + MOBILE)
+    // 5. MENU (CLIQUE + MOBILE)
     // ============================
     const closeMobileMenu = () => {
         if (navLinksList && navLinksList.classList.contains('show')) {
@@ -211,7 +160,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ============================
-    // 7. SCROLL: HEADER, PROGRESSO E BACK-TO-TOP
+    // 6. SCROLL: HEADER, PROGRESSO E BACK-TO-TOP
     // ============================
     let ticking = false;
 
@@ -255,7 +204,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ============================
-    // 8. ANO DINÂMICO NO RODAPÉ
+    // 7. ANO DINÂMICO NO RODAPÉ
     // ============================
     const yearSpan = document.querySelector('[data-current-year]');
     if (yearSpan) {
