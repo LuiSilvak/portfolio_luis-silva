@@ -12,22 +12,12 @@ export const projetos = [
   },
   {
     titulo: "Bot Automatizado para Moodle",
-    descricao: "Robô em Selenium que faz login em uma plataforma Moodle, navega até um curso específico e lista as seções disponíveis.",
+    descricao: "Robô em Selenium que faz login em uma plataforma Moodle, abre um curso pelo nome e lista as seções disponíveis. Configurado para o ambiente público de demonstração do Moodle.",
     imagem: "https://opengraph.githubassets.com/1/LuiSilvak/bot_moodle",
     tipo: "imagem",
     conteudo: "https://opengraph.githubassets.com/1/LuiSilvak/bot_moodle",
     linkLive: "",
     linkRepo: "https://github.com/LuiSilvak/bot_moodle",
-    tecnologias: ["Python", "Selenium", "RPA"]
-  },
-  {
-    titulo: "Bot Automatizado — Site ESCEX",
-    descricao: "Robô em Selenium que acessa o site da Escola de Contas do TCE-MA e interage com a página (cliques, preenchimento de campos e navegação).",
-    imagem: "https://opengraph.githubassets.com/1/LuiSilvak/bot_automatizado",
-    tipo: "imagem",
-    conteudo: "https://opengraph.githubassets.com/1/LuiSilvak/bot_automatizado",
-    linkLive: "",
-    linkRepo: "https://github.com/LuiSilvak/bot_automatizado",
     tecnologias: ["Python", "Selenium", "RPA"]
   },
   {

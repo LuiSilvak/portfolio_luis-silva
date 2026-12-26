@@ -2,7 +2,7 @@
 export const projetos = [
   {
     titulo: "Previsão de Vendas com Regressão Linear",
-    descricao: "Modelo de regressão linear que prevê vendas a partir dos gastos com publicidade, avaliado com MSE e R² e com gráfico comparando valores reais e previstos.",
+    descricao: "Projeto de estudo: regressão linear que estima vendas a partir dos gastos com publicidade, com separação entre treino e teste, avaliação por MSE e R² e gráfico de valores reais e previstos. Dados simulados.",
     imagem: "./images/previsao-vendas.jpg",
     tipo: "imagem",
     conteudo: "./images/previsao-vendas.jpg",
@@ -12,7 +12,7 @@ export const projetos = [
   },
   {
     titulo: "Analisador de Sentimentos de Textos",
-    descricao: "Classificação de textos em positivo, negativo ou neutro a partir da polaridade calculada com TextBlob e NLTK.",
+    descricao: "Projeto de estudo: classifica um texto em inglês como positivo, negativo ou neutro a partir da polaridade calculada pelo TextBlob.",
     imagem: "https://opengraph.githubassets.com/1/LuiSilvak/text_sentiment-",
     tipo: "imagem",
     conteudo: "https://opengraph.githubassets.com/1/LuiSilvak/text_sentiment-",
@@ -22,7 +22,7 @@ export const projetos = [
   },
   {
     titulo: "Analisador de Dados de Redes Sociais",
-    descricao: "Análise exploratória de engajamento (curtidas, comentários, compartilhamentos) e crescimento de seguidores, com estatísticas por rede social e gráficos de tendência.",
+    descricao: "Projeto de estudo: resumo estatístico do engajamento de publicações (curtidas, comentários e compartilhamentos), com a de maior engajamento e gráficos por data e por publicação. Dados simulados.",
     imagem: "./images/redes-sociais.jpg",
     tipo: "imagem",
     conteudo: "./images/redes-sociais.jpg",
@@ -32,7 +32,7 @@ export const projetos = [
   },
   {
     titulo: "Analisador de Dados Meteorológicos",
-    descricao: "Resumo estatístico e análise de correlação entre temperatura, umidade e pressão atmosférica, com gráficos de variação ao longo do tempo.",
+    descricao: "Projeto de estudo: resumo estatístico, gráficos no tempo e matriz de correlação entre temperatura, umidade e pressão atmosférica. Dados simulados.",
     imagem: "./images/meteorologia.jpg",
     tipo: "imagem",
     conteudo: "./images/meteorologia.jpg",
