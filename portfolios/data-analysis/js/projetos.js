@@ -54,7 +54,7 @@ export const projetos = [
   },
   {
     titulo: "Dashboards Gerenciais — TCE-MA (ESCEX)",
-    descricao: "Experiência profissional (2021–2022): dashboards em Power BI e Qlik Sense para acompanhamento das capacitações da Escola de Contas do TCE-MA, com mashups Qlik integrados ao portal institucional de dados (acesso restrito).",
+    descricao: "Experiência profissional (2021–2025): dashboards em Power BI e Qlik Sense para acompanhamento das capacitações da Escola Superior de Controle Externo (ESCEX) do TCE-MA, com mashups Qlik integrados ao portal institucional de dados (acesso restrito).",
     imagem: "",
     tipo: "imagem",
     conteudo: "",

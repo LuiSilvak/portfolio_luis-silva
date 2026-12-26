@@ -32,7 +32,7 @@ export const projetos = [
   },
   {
     titulo: "Extração e Tratamento de Dados — PD Case",
-    descricao: "Experiência profissional (2022–2025): consultas SQL complexas nas bases dos sistemas da Escola de Contas do TCE-MA (ESCEX), extração e tratamento de dados para análises gerenciais e automação da coleta com scripts Python.",
+    descricao: "Experiência profissional (2022–2025): consultas SQL complexas nas bases dos sistemas da Escola Superior de Controle Externo (ESCEX) do TCE-MA, extração e tratamento de dados para análises gerenciais e automação da coleta com scripts Python.",
     imagem: "",
     tipo: "imagem",
     conteudo: "",

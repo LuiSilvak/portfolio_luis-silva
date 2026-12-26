@@ -12,7 +12,7 @@ export const projetos = [
   },
   {
     titulo: "Servidores Linux e Plataformas Educacionais — TCE-MA",
-    descricao: "Experiência profissional (2021–2022): administração de servidores Linux e das plataformas Moodle (ensino a distância) e Koha (biblioteca) da Escola de Contas do TCE-MA.",
+    descricao: "Experiência profissional (2021–2022): administração de servidores Linux e das plataformas Moodle (ensino a distância) e Koha (biblioteca) da Escola Superior de Controle Externo (ESCEX) do TCE-MA.",
     imagem: "",
     tipo: "imagem",
     conteudo: "",
